@@ -1,10 +1,10 @@
 # Austin Jobs
 
-Open roles in Austin: 109 roles at 40 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=austin).** Last updated 2026-12-05.
+Open roles in Austin: 108 roles at 40 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=austin).** Last updated 2026-12-06.
 
-All 109 are listed below. Browse the newest on [warmada.com/jobs/austin](https://warmada.com/jobs/austin?utm_source=github&utm_medium=list&utm_campaign=austin).
+All 108 are listed below. Browse the newest on [warmada.com/jobs/austin](https://warmada.com/jobs/austin?utm_source=github&utm_medium=list&utm_campaign=austin).
 
-**By role:** Software Engineering (23) · Hardware Engineering (12) · Product Management (1) · Marketing (4) · Sales (14) · Customer Success (5) · Operations (6) · Finance (2) · HR & Recruiting (2) · Legal & Compliance (2) · Other (38)
+**By role:** Software Engineering (23) · Hardware Engineering (12) · Product Management (1) · Marketing (4) · Sales (13) · Customer Success (5) · Operations (6) · Finance (2) · HR & Recruiting (2) · Legal & Compliance (2) · Other (38)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. A role is on this list when its posting names Austin. The section comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -70,7 +70,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Tonal](https://warmada.com/companies/tonal?utm_source=github&utm_medium=list&utm_campaign=austin) | Senior Manager, Retail Partnerships &amp; Channel Marketing | Austin, TX | Nov 24 | [Apply](https://jobs.ashbyhq.com/tonal/79005a8d-aac9-4b09-925a-96b0664d1821) · [Find the hiring manager](https://warmada.com/job/tonal-senior-manager-retail-partnerships-and-channel-marketing-b20db9b9-61eb-4c95-bd9a-e39b72788bd0?utm_source=github&utm_medium=list&utm_campaign=austin) |
 | [Ownwell](https://warmada.com/companies/ownwell?utm_source=github&utm_medium=list&utm_campaign=austin) | Marketing Manager, Partnerships &amp; Brand Activation | Austin, TX | Nov 24 | [Apply](https://job-boards.greenhouse.io/ownwell/jobs/4731851006) · [Find the hiring manager](https://warmada.com/job/ownwell-marketing-manager-partnerships-and-brand-activation-4e4d06b0-d80e-4607-a1be-f032f114a024?utm_source=github&utm_medium=list&utm_campaign=austin) |
 
-## Sales (14)
+## Sales (13)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -87,7 +87,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [2020 Companies, Inc.](https://warmada.com/companies/2020-companies-inc?utm_source=github&utm_medium=list&utm_campaign=austin) | Seasonal Meta Floater Sales Specialist | Austin, TX | Nov 24 | [Apply](https://2020companies.wd1.myworkdayjobs.com/External_Careers/job/Austin-TX/Seasonal-Meta-Floater-Sales-Specialist_REQ_116476) · [Find the hiring manager](https://warmada.com/job/2020-companies-inc-seasonal-meta-floater-sales-specialist-8d03c48a-564c-4020-9c1c-0680b93ea6ae?utm_source=github&utm_medium=list&utm_campaign=austin) |
 | [Ambient.ai](https://warmada.com/companies/ambient-ai?utm_source=github&utm_medium=list&utm_campaign=austin) | Business Development Representative | Austin | Nov 23 | [Apply](https://jobs.ashbyhq.com/ambient.ai/8ca804eb-09d8-480f-a9da-ecd974147403) · [Find the hiring manager](https://warmada.com/job/ambient-ai-business-development-representative-ead079b3-17c4-45e9-9416-1821a514e1b3?utm_source=github&utm_medium=list&utm_campaign=austin) |
 | memoryBlue | Account Executive - Texas | Austin, TX; Dallas, TX | Nov 23 | [Apply](https://memoryblue.com/jobs/4731779006?gh_jid=4731779006) · [Find the hiring manager](https://warmada.com/job/memoryblue-account-executive-texas-7ca36e0f-6ea8-4094-a29b-072be7de6667?utm_source=github&utm_medium=list&utm_campaign=austin) |
-| Rev | Enterprise Account Executive, Law Enforcement | Austin, TX | Nov 22 | [Apply](https://jobs.ashbyhq.com/rev/133ba18b-c284-45b6-9e06-d4eed297f59b) · [Find the hiring manager](https://warmada.com/job/rev-enterprise-account-executive-law-enforcement-526d847e-e6de-4487-9612-9e2aed43ddcb?utm_source=github&utm_medium=list&utm_campaign=austin) |
 
 ## Customer Success (5)
 
